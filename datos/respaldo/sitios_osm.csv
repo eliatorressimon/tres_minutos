@@ -84,7 +84,7 @@ osm-n5299314561,Estación de metro,Valdecarros,-3.592117,40.35999
 osm-n5299314562,Estación de metro,Las Suertes,-3.599163,40.363504
 osm-n5299314564,Estación de metro,Congosto,-3.618727,40.372198
 osm-n5299314565,Estación de metro,Villa de Vallecas,-3.621325,40.37943
-osm-n5299314566,Estación de metro,Sierra de Guadalupe,-3.624921,40.382582
+osm-n5299314566,Estación de metro,Sierra de Guadalupe-Universidad,-3.624921,40.382582
 osm-n5299314567,Estación de metro,Miguel Hernández,-3.640007,40.387548
 osm-n5299314568,Estación de metro,Alto del Arenal,-3.645813,40.39005
 osm-n5299314569,Estación de metro,Buenos Aires,-3.653876,40.391624
@@ -129,7 +129,7 @@ osm-n5302296737,Estación de metro,Colón,-3.692041,40.425801
 osm-n5302296738,Estación de metro,Alonso Martínez,-3.695983,40.427406
 osm-n5302296740,Estación de metro,San Bernardo,-3.705761,40.429772
 osm-n5302296743,Estación de metro,Argüelles,-3.716172,40.430727
-osm-n5302313738,Estación de metro,Avenida de América,-3.677296,40.437648
+osm-n5302313738,Estación de metro,Avenida de América,-3.677039,40.437894
 osm-n5303127327,Estación de metro,Casa de Campo,-3.760931,40.403486
 osm-n5303127329,Estación de metro,Campamento,-3.768279,40.394683
 osm-n5303127330,Estación de metro,Empalme,-3.765486,40.390726
@@ -221,7 +221,7 @@ osm-n5305116636,Estación de metro,Hospital Severo Ochoa,-3.767829,40.321776
 osm-n5305116637,Estación de metro,Casa del Reloj,-3.759455,40.326674
 osm-n5305116638,Estación de metro,Julián Besteiro,-3.752385,40.334622
 osm-n5305116640,Estación de metro,El Bercial,-3.729993,40.329394
-osm-n5305116641,Estación de metro,Los Espartales,-3.718322,40.324177
+osm-n5305116641,Estación de metro,Los Espartales-Coliseum,-3.718322,40.324177
 osm-n5305116644,Estación de metro,Juan de la Cierva,-3.722474,40.311798
 osm-n5305116645,Estación de metro,Getafe Central,-3.734031,40.309998
 osm-n5305116646,Estación de metro,Alonso de Mendoza,-3.737051,40.300135
@@ -358,8 +358,7 @@ osm-n13395053375,Estación de tren,Humanes,-3.828444,40.25563
 osm-n13644968980,Estación de tren,El Pimpollar,-4.28277,40.567684
 osm-n13728638056,Estación de tren,El Escorial,-4.132322,40.585256
 osm-n13728638058,Estación de tren,Villalba de Guadarrama,-4.008153,40.626382
-osm-n14063949035,Estación de tren,Parla Norte (2027),-3.752131,40.243348
-osm-n14144040822,Estación de tren,La Tenería (2027),-3.704221,40.257855
+osm-n14144040822,Estación de tren,La Tenería (2027),-3.704301,40.257742
 osm-n1534461496,Estación de tren,Las Águilas,-3.780377,40.381459
 osm-n2092341608,Estación de tren,Colmenar Viejo,-3.776564,40.645201
 osm-n2402710369,Estación de tren,Alcobendas - San Sebastián de los Reyes,-3.634601,40.546747
@@ -475,7 +474,6 @@ osm-w298555776,Guardia Civil,Guardia Civil - Casa Cuartel de Colmenar Viejo,-3.7
 osm-w301440599,Guardia Civil,Guardia Civil - Cuartel de Guadarrama,-4.08816,40.671151
 osm-w301709432,Guardia Civil,,-3.886917,40.491989
 osm-w350857258,Guardia Civil,Guardia Civil,-3.637844,40.988859
-osm-w351837750,Guardia Civil,Cuartel de la Guardia Civil,-3.681268,40.197049
 osm-w369549249,Guardia Civil,Guardia Civil- Cuartel de Hoyo de Manzanares.,-3.902714,40.62617
 osm-w394057595,Guardia Civil,Guardia Civil - Casa Real,-3.772656,40.513764
 osm-w402439415,Guardia Civil,Puesto Guardia Civil de Lozoyuela,-3.613126,40.922886
@@ -523,6 +521,7 @@ osm-w404234619,Guardia Civil,Guardia Civil - Cuartel de San Martín de Valdeigle
 osm-w404234621,Guardia Civil,Guardia Civil - Cuartel de Cenicientos.,-4.464782,40.265338
 osm-w440595559,Guardia Civil,,-3.575994,40.212908
 osm-w440672247,Guardia Civil,Casa Cuartel de la Guardia Civil,-3.572304,40.210534
+osm-w453418397,Guardia Civil,Cuartel de la Guardia Civil,-3.681254,40.196822
 osm-w660676394,Guardia Civil,Guardia Civil,-3.437745,40.232522
 osm-w839047140,Guardia Civil,Guardia Civil,-3.236928,40.254796
 osm-w926398598,Guardia Civil,Guardia Civil,-3.697596,40.399604
@@ -565,6 +564,7 @@ osm-n12243212239,Policía local,Policía Local,-3.831915,40.334233
 osm-n1256627068,Policía local,Policía Local Ajalvir,-3.480176,40.535838
 osm-n13203521299,Policía local,Policia Local,-3.583744,40.628691
 osm-n14047379935,Policía local,Policía Municipal - UID Centro Norte.,-3.705538,40.4213
+osm-n14460781771,Policía local,Policía Local de Los Molinos,-4.0717,40.714644
 osm-n1504302558,Policía local,Policía Local,-3.381339,40.339139
 osm-n1597027059,Policía local,Policía Municipal de Fuenlabrada,-3.799997,40.284418
 osm-n1598174215,Policía local,Policía Local,-3.475779,40.458902
@@ -590,7 +590,7 @@ osm-n4706453907,Policía local,Policía local,-3.36504,40.405426
 osm-n4790799627,Policía local,Policía Local Cadalso de los Vidrios,-4.444244,40.302335
 osm-n4982577921,Policía local,Policía Local,-4.148902,40.591505
 osm-n5942671298,Policía local,Policía Local,-3.47844,40.313413
-osm-n6363174599,Policía local,Policía Local Cercedilla,-4.055211,40.741548
+osm-n6363174599,Policía local,Policía Local de Cercedilla,-4.058597,40.740364
 osm-n681240212,Policía local,Policía Municipal,-3.865015,40.72695
 osm-n7058782393,Policía local,Policia local,-3.243571,40.365161
 osm-n7157233509,Policía local,Policía Local,-3.608156,40.787786
@@ -630,7 +630,7 @@ osm-w261424603,Policía local,Policía Municipal de Cubas de la Sagra,-3.83904,4
 osm-w262715727,Policía local,Policía Local de Ciempozuelos,-3.618672,40.159472
 osm-w267814810,Policía local,Policía Local de Rivas,-3.530547,40.347328
 osm-w28490934,Policía local,Policía Local de Ciempozuelos,-3.626467,40.157283
-osm-w293168340,Policía local,Policía Municipal,-4.091779,40.673606
+osm-w293168340,Policía local,Policía Local de Guadarrama,-4.091779,40.673606
 osm-w297538723,Policía local,Policía Local,-4.007111,40.573017
 osm-w304068150,Policía local,Edificio de Seguridad: Policía Local y Protección Civil Mejorada del Campo,-3.491072,40.392527
 osm-w314461518,Policía local,Policía Municipal - UID Tetuán.,-3.699036,40.472699
@@ -656,7 +656,6 @@ osm-w457982776,Policía local,Policía local de Sevilla la Nueva,-4.012965,40.35
 osm-w459614335,Policía local,Navalagamella Policia Local,-4.123911,40.469122
 osm-w692563789,Policía local,Policía Local,-3.518753,40.505796
 osm-w789994385,Policía local,Policía Local,-3.614499,40.681044
-osm-w912915059,Policía local,Policía Local,-4.072694,40.713831
 osm-n12243212238,Policía nacional,Policía Nacional - Comisaría de Alcorcón.,-3.832249,40.33392
 osm-n13519864901,Policía nacional,,-3.591835,40.492761
 osm-n14313402801,Policía nacional,Cuerpo Nacional de Policia,-3.61349,40.438067
@@ -698,7 +697,8 @@ osm-w393476492,Policía nacional,Comisaría General de Extranjería y Fronteras,
 osm-w393476494,Policía nacional,Policía Nacional - Comisaría de Arganzuela.,-3.706102,40.405392
 osm-w394043504,Policía nacional,Policía Nacional - Comisaría de Chamartín.,-3.672252,40.469083
 osm-w394043508,Policía nacional,Policía Nacional - Complejo de Canillas.,-3.641412,40.467227
-osm-w394112023,Policía nacional,Comisaría Policia Nacional de Parla,-3.772513,40.233777
+osm-w394112023,Policía nacional,Comisaría Policia Nacional de Parla,-3.772458,40.233725
+osm-w394112024,Policía nacional,Policía Nacional - Comisaría de Parla.,-3.772601,40.233849
 osm-w394112026,Policía nacional,Comisaría Policía Nacional de Getafe,-3.730308,40.313817
 osm-w483717677,Policía nacional,Comisaría Integral del Distrito Chamartín,-3.668743,40.461117
 osm-w605917509,Policía nacional,Comisaría Integral del Distrito Puente de Vallecas,-3.652206,40.388904

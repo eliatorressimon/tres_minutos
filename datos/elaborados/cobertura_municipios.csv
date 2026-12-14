@@ -3,12 +3,12 @@ cod_ine_muni,municipio,poblacion,pct_martes_11h,pct_domingo_3h,tiene_desfibrilad
 28002,Ajalvir,4591,7.8,0.0,True
 28003,Alameda del Valle,236,46.9,46.9,True
 28004,"Álamo, El",10163,23.7,14.0,True
-28005,Alcalá de Henares,200154,33.3,9.8,True
+28005,Alcalá de Henares,200154,35.5,9.8,True
 28006,Alcobendas,121324,62.0,16.3,True
-28007,Alcorcón,174474,45.3,23.4,True
+28007,Alcorcón,174474,45.5,23.4,True
 28008,Aldea del Fresno,3396,28.5,28.5,True
 28009,Algete,20938,2.2,0.0,True
-28010,Alpedrete,15413,36.4,29.0,True
+28010,Alpedrete,15413,37.1,29.7,True
 28011,Ambite,725,19.7,19.7,True
 28012,Anchuelo,1402,66.6,66.6,True
 28013,Aranjuez,62708,29.2,12.2,True
@@ -45,9 +45,9 @@ cod_ine_muni,municipio,poblacion,pct_martes_11h,pct_domingo_3h,tiene_desfibrilad
 28044,Colmenarejo,9594,13.4,11.8,True
 28045,Colmenar Viejo,57110,43.9,9.8,True
 28046,Collado Mediano,7677,0.0,0.0,True
-28047,Collado Villalba,67037,25.0,11.1,True
+28047,Collado Villalba,67037,25.6,11.7,True
 28048,Corpa,835,47.5,0.0,True
-28049,Coslada,79351,59.6,31.4,True
+28049,Coslada,79351,59.8,31.5,True
 28050,Cubas de la Sagra,6980,0.0,0.0,True
 28051,Chapinería,2661,0.2,0.0,True
 28052,Chinchón,5742,0.0,0.0,True
@@ -64,7 +64,7 @@ cod_ine_muni,municipio,poblacion,pct_martes_11h,pct_domingo_3h,tiene_desfibrilad
 28063,Gargantilla del Lozoya y Pinilla de Buitrago,405,0.0,0.0,True
 28064,Gascones,250,68.1,68.1,True
 28065,Getafe,193797,42.8,24.1,True
-28066,Griñón,10524,28.0,4.2,True
+28066,Griñón,10524,28.5,4.7,True
 28067,Guadalix de la Sierra,6942,32.7,0.0,True
 28068,Guadarrama,17144,18.1,6.9,True
 28069,"Hiruela, La",88,87.6,0.0,True
@@ -76,8 +76,8 @@ cod_ine_muni,municipio,poblacion,pct_martes_11h,pct_domingo_3h,tiene_desfibrilad
 28075,Loeches,9223,20.3,0.0,True
 28076,Lozoya,600,54.1,54.1,True
 28078,Madarcos,69,88.1,88.1,True
-28079,Madrid,3414245,62.1,40.5,True
-28080,Majadahonda,72704,30.9,16.1,True
+28079,Madrid,3414245,62.5,40.6,True
+28080,Majadahonda,72704,31.3,16.6,True
 28082,Manzanares el Real,9594,41.0,21.4,True
 28083,Meco,15811,5.8,0.0,True
 28084,Mejorada del Campo,24571,13.3,13.3,True
@@ -85,10 +85,10 @@ cod_ine_muni,municipio,poblacion,pct_martes_11h,pct_domingo_3h,tiene_desfibrilad
 28086,"Molar, El",9805,0.0,0.0,False
 28087,"Molinos, Los",4719,0.0,0.0,True
 28088,Montejo de la Sierra,344,11.9,0.0,True
-28089,Moraleja de Enmedio,5564,6.0,0.0,True
+28089,Moraleja de Enmedio,5564,20.6,0.0,True
 28090,Moralzarzal,14460,3.2,0.2,True
 28091,Morata de Tajuña,8086,48.6,9.9,True
-28092,Móstoles,211596,38.0,12.8,True
+28092,Móstoles,211596,38.0,13.2,True
 28093,Navacerrada,3256,0.0,0.0,True
 28094,Navalafuente,1722,4.2,0.0,True
 28095,Navalagamella,3170,39.2,39.2,True
@@ -99,10 +99,10 @@ cod_ine_muni,municipio,poblacion,pct_martes_11h,pct_domingo_3h,tiene_desfibrilad
 28101,Olmeda de las Fuentes,434,64.7,64.7,True
 28102,Orusco de Tajuña,1480,53.8,53.8,True
 28104,Paracuellos de Jarama,27035,20.2,4.7,True
-28106,Parla,135647,31.0,7.6,True
-28107,Patones,536,30.0,30.0,True
+28106,Parla,135647,32.1,8.7,True
+28107,Patones,536,30.2,30.2,True
 28108,Pedrezuela,6509,0.9,0.9,True
-28109,Pelayos de la Presa,3135,0.0,0.0,True
+28109,Pelayos de la Presa,3135,0.5,0.5,True
 28110,Perales de Tajuña,3235,0.1,0.1,True
 28111,Pezuela de las Torres,1003,39.7,39.7,True
 28112,Pinilla del Valle,200,58.9,0.0,True
@@ -120,10 +120,10 @@ cod_ine_muni,municipio,poblacion,pct_martes_11h,pct_domingo_3h,tiene_desfibrilad
 28124,Robledillo de la Jara,119,58.2,58.2,True
 28125,Robledo de Chavela,4697,0.0,0.0,False
 28126,Robregordo,79,71.4,71.4,True
-28127,"Rozas de Madrid, Las",98244,18.5,9.5,True
+28127,"Rozas de Madrid, Las",98244,19.9,11.0,True
 28128,Rozas de Puerto Real,561,0.0,0.0,True
 28129,San Agustín del Guadalix,13792,0.0,0.0,True
-28130,San Fernando de Henares,38789,62.7,37.3,True
+28130,San Fernando de Henares,38789,64.3,42.8,True
 28131,San Lorenzo de El Escorial,18578,47.1,16.7,True
 28132,San Martín de la Vega,20547,12.7,0.0,True
 28133,San Martín de Valdeiglesias,8986,5.9,4.8,True
@@ -142,7 +142,7 @@ cod_ine_muni,municipio,poblacion,pct_martes_11h,pct_domingo_3h,tiene_desfibrilad
 28148,Torrejón de Ardoz,142399,68.3,55.6,True
 28149,Torrejón de la Calzada,10504,8.8,0.1,True
 28150,Torrejón de Velasco,4895,14.5,0.0,True
-28151,Torrelaguna,4896,15.6,14.1,True
+28151,Torrelaguna,4896,15.9,14.3,True
 28152,Torrelodones,24622,30.7,12.0,True
 28153,Torremocha de Jarama,1023,31.0,31.0,True
 28154,Torres de la Alameda,7595,0.0,0.0,True
@@ -152,7 +152,7 @@ cod_ine_muni,municipio,poblacion,pct_martes_11h,pct_domingo_3h,tiene_desfibrilad
 28158,Valdemanco,1119,0.0,0.0,False
 28159,Valdemaqueda,871,34.1,24.0,True
 28160,Valdemorillo,14261,13.0,3.3,True
-28161,Valdemoro,85195,31.7,8.3,True
+28161,Valdemoro,85195,35.1,8.3,True
 28162,Valdeolmos-Alalpardo,4555,12.1,4.2,True
 28163,Valdepiélagos,615,47.2,47.2,True
 28164,Valdetorres de Jarama,5095,0.0,0.0,False
@@ -176,5 +176,5 @@ cod_ine_muni,municipio,poblacion,pct_martes_11h,pct_domingo_3h,tiene_desfibrilad
 28182,Villavieja del Lozoya,335,44.2,44.2,True
 28183,Zarzalejo,1860,51.0,11.7,True
 28901,Lozoyuela-Navas-Sieteiglesias,1444,14.9,14.9,True
-28902,Puentes Viejas,762,0.0,0.0,True
-28903,Tres Cantos,53842,68.0,46.1,True
+28902,Puentes Viejas,762,0.1,0.1,True
+28903,Tres Cantos,53842,68.6,46.1,True
