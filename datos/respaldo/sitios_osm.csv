@@ -32,7 +32,7 @@ osm-w27491906,Bomberos,,-3.804752,40.422505
 osm-w289251522,Bomberos,Retén de bomberos,-4.07847,40.740859
 osm-w297745958,Bomberos,Parque de Bomberos - Alcobendas. Nº11.,-3.620453,40.534977
 osm-w298891388,Bomberos,,-3.760416,40.247264
-osm-w298891389,Bomberos,Parque de Bomberos - Parla. Nº31.,-3.76068,40.247452
+osm-w298891389,Bomberos,Parque de Bomberos - Parla. Nº31.,-3.760627,40.247518
 osm-w314461517,Bomberos,Parque de Bomberos Nº4,-3.695956,40.470945
 osm-w344609201,Bomberos,,-3.627125,40.933953
 osm-w375202284,Bomberos,Parque de Bomberos - Aranjuez. Nº 33,-3.612315,40.025298
@@ -124,7 +124,7 @@ osm-n5302296732,Estación de metro,Diego de León,-3.67472,40.434474
 osm-n5302296733,Estación de metro,Lista,-3.675399,40.429397
 osm-n5302296734,Estación de metro,Goya,-3.6762,40.424699
 osm-n5302296735,Estación de metro,Velázquez,-3.682539,40.425177
-osm-n5302296736,Estación de metro,Serrano,-3.686901,40.425387
+osm-n5302296736,Estación de metro,Serrano,-3.686896,40.425347
 osm-n5302296737,Estación de metro,Colón,-3.692041,40.425801
 osm-n5302296738,Estación de metro,Alonso Martínez,-3.695983,40.427406
 osm-n5302296740,Estación de metro,San Bernardo,-3.705761,40.429772
@@ -394,7 +394,7 @@ osm-n5323342059,Estación de tren,Robledo de Chavela,-4.247136,40.521216
 osm-n5448172309,Estación de tren,El Pozo,-3.656095,40.376166
 osm-n5868423604,Estación de tren,Castillejo-Añover,-3.738593,39.949573
 osm-n6068519469,Estación de tren,La Garena,-3.392993,40.480345
-osm-n6178980292,Estación de tren,Parla,-3.769358,40.241046
+osm-n6178980292,Estación de tren,Parla,-3.769385,40.240904
 osm-n6179305125,Estación de tren,Villaverde Alto,-3.711587,40.341517
 osm-n6179305128,Estación de tren,Las Margaritas Universidad,-3.727309,40.322959
 osm-n6179305132,Estación de tren,Getafe Sector 3,-3.737323,40.288339
@@ -635,7 +635,6 @@ osm-w297538723,Policía local,Policía Local,-4.007111,40.573017
 osm-w304068150,Policía local,Edificio de Seguridad: Policía Local y Protección Civil Mejorada del Campo,-3.491072,40.392527
 osm-w314461518,Policía local,Policía Municipal - UID Tetuán.,-3.699036,40.472699
 osm-w333950070,Policía local,Policía Municipal - UID Villa de Vallecas,-3.614327,40.379033
-osm-w335346712,Policía local,Policía Municipal - UID de Ciudad Lineal.,-3.638325,40.434626
 osm-w338967138,Policía local,Policía Municipal,-4.015737,40.55979
 osm-w353469639,Policía local,Policía Municipal - UID de Usera,-3.703565,40.374457
 osm-w379558747,Policía local,Policía Municipal,-3.47376,40.448365
@@ -697,8 +696,7 @@ osm-w393476492,Policía nacional,Comisaría General de Extranjería y Fronteras,
 osm-w393476494,Policía nacional,Policía Nacional - Comisaría de Arganzuela.,-3.706102,40.405392
 osm-w394043504,Policía nacional,Policía Nacional - Comisaría de Chamartín.,-3.672252,40.469083
 osm-w394043508,Policía nacional,Policía Nacional - Complejo de Canillas.,-3.641412,40.467227
-osm-w394112023,Policía nacional,Comisaría Policia Nacional de Parla,-3.772458,40.233725
-osm-w394112024,Policía nacional,Policía Nacional - Comisaría de Parla.,-3.772601,40.233849
+osm-w394112024,Policía nacional,Policía Nacional - Comisaría de Parla.,-3.772618,40.233862
 osm-w394112026,Policía nacional,Comisaría Policía Nacional de Getafe,-3.730308,40.313817
 osm-w483717677,Policía nacional,Comisaría Integral del Distrito Chamartín,-3.668743,40.461117
 osm-w605917509,Policía nacional,Comisaría Integral del Distrito Puente de Vallecas,-3.652206,40.388904

@@ -76,7 +76,7 @@ cod_ine_muni,municipio,poblacion,pct_martes_11h,pct_domingo_3h,tiene_desfibrilad
 28075,Loeches,9223,20.3,0.0,True
 28076,Lozoya,600,54.1,54.1,True
 28078,Madarcos,69,88.1,88.1,True
-28079,Madrid,3414245,62.5,40.6,True
+28079,Madrid,3414245,62.5,40.7,True
 28080,Majadahonda,72704,31.3,16.6,True
 28082,Manzanares el Real,9594,41.0,21.4,True
 28083,Meco,15811,5.8,0.0,True
@@ -120,7 +120,7 @@ cod_ine_muni,municipio,poblacion,pct_martes_11h,pct_domingo_3h,tiene_desfibrilad
 28124,Robledillo de la Jara,119,58.2,58.2,True
 28125,Robledo de Chavela,4697,0.0,0.0,False
 28126,Robregordo,79,71.4,71.4,True
-28127,"Rozas de Madrid, Las",98244,19.9,11.0,True
+28127,"Rozas de Madrid, Las",98244,20.7,11.0,True
 28128,Rozas de Puerto Real,561,0.0,0.0,True
 28129,San Agustín del Guadalix,13792,0.0,0.0,True
 28130,San Fernando de Henares,38789,64.3,42.8,True

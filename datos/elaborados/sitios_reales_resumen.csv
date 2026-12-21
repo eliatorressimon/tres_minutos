@@ -1,8 +1,8 @@
 caso,locales,pct_antes,pct_despues,vecinos_nuevos
-"Todas las gasolineras 24 h, domingo 3:00",551,10.5,11.5,65234
-"Todas las comisarías, cuarteles y parques de bomberos, domingo 3:00",330,10.5,11.7,80594
-"Gasolineras 24 h, comisarías, cuarteles y bomberos juntos, domingo 3:00",881,10.5,12.6,143167
-"Todas las farmacias, martes 11:00",2960,20.9,50.8,2096874
-"Todas las estaciones de metro y tren, martes 11:00",378,20.9,21.8,64216
+"Todas las gasolineras 24 h, domingo 3:00",551,10.6,11.5,65234
+"Todas las comisarías, cuarteles y parques de bomberos, domingo 3:00",328,10.6,11.7,77519
+"Gasolineras 24 h, comisarías, cuarteles y bomberos juntos, domingo 3:00",879,10.6,12.6,140092
+"Todas las farmacias, martes 11:00",2961,20.9,50.8,2095760
+"Todas las estaciones de metro y tren, martes 11:00",378,20.9,21.8,63458
 "Contando centros de salud y hospitales, martes 11:00",486,20.9,23.6,191790
-"Contando hospitales, domingo 3:00",60,10.5,10.6,7398
+"Contando hospitales, domingo 3:00",60,10.6,10.7,7398
